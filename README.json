@@ -175,8 +175,8 @@
                 "id": 37318294,
                 "language": "Java",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-28T04:34:32Z",
-                "open_issues": 346,
+                "last_commit": "2026-11-28T11:27:07Z",
+                "open_issues": 344,
                 "owner": "sepinf-inc",
                 "repo": "IPED",
                 "stars": 3115,
@@ -204,7 +204,7 @@
                 "open_issues": 64,
                 "owner": "Invoke-IR",
                 "repo": "PowerForensics",
-                "stars": 1443,
+                "stars": 1444,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:55:35.056Z"
@@ -225,7 +225,7 @@
                 "open_issues": 262,
                 "owner": "certtools",
                 "repo": "intelmq",
-                "stars": 1143,
+                "stars": 1144,
                 "topics": [
                   "alerts",
                   "automation",
@@ -415,7 +415,7 @@
                 "open_issues": 501,
                 "owner": "osquery",
                 "repo": "osquery",
-                "stars": 23809,
+                "stars": 23810,
                 "topics": [
                   "hacktoberfest",
                   "intrusion-detection",
@@ -512,7 +512,7 @@
                 "open_issues": 65,
                 "owner": "Velocidex",
                 "repo": "velociraptor",
-                "stars": 4526,
+                "stars": 4528,
                 "topics": [
                   "digital-forensics",
                   "endpoint-discovery",
@@ -541,7 +541,7 @@
                 "open_issues": 36,
                 "owner": "jtsylve",
                 "repo": "LiME",
-                "stars": 2064,
+                "stars": 2065,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:55:35.056Z"
@@ -863,7 +863,7 @@
                 "id": 38929387,
                 "language": "C#",
                 "license": "MIT",
-                "last_commit": "2026-11-21T13:58:58Z",
+                "last_commit": "2026-11-28T17:29:46Z",
                 "open_issues": 0,
                 "owner": "EricZimmerman",
                 "repo": "bstrings",
@@ -1573,7 +1573,7 @@
                 "open_issues": 7,
                 "owner": "MobSF",
                 "repo": "Mobile-Security-Framework-MobSF",
-                "stars": 22368,
+                "stars": 22378,
                 "topics": [
                   "android-security",
                   "api-testing",
@@ -1635,11 +1635,11 @@
                 "id": 242402791,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-28T04:38:47Z",
-                "open_issues": 63,
+                "last_commit": "2026-11-29T02:05:11Z",
+                "open_issues": 65,
                 "owner": "abrignoni",
                 "repo": "ALEAPP",
-                "stars": 1057,
+                "stars": 1060,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:55:35.056Z"
@@ -1976,10 +1976,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-25T06:10:05Z",
-                "open_issues": 372,
+                "open_issues": 383,
                 "owner": "log2timeline",
                 "repo": "plaso",
-                "stars": 2207,
+                "stars": 2206,
                 "topics": [
                   "forensics",
                   "parsing",
@@ -2213,7 +2213,7 @@
                 "open_issues": 24,
                 "owner": "GuidoBartoli",
                 "repo": "sherloq",
-                "stars": 3273,
+                "stars": 3274,
                 "topics": [
                   "digital-image-forensics",
                   "forensic-image-analysis",
@@ -2248,7 +2248,7 @@
                 "open_issues": 103,
                 "owner": "ReFirmLabs",
                 "repo": "binwalk",
-                "stars": 14755,
+                "stars": 14756,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:55:35.056Z"
@@ -2360,7 +2360,7 @@
                 "open_issues": 26,
                 "owner": "ElevenPaths",
                 "repo": "FOCA",
-                "stars": 3679,
+                "stars": 3681,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:55:35.056Z"
@@ -2431,7 +2431,7 @@
                 "open_issues": 75,
                 "owner": "apsdehal",
                 "repo": "awesome-ctf",
-                "stars": 12030,
+                "stars": 12033,
                 "topics": [
                   "awesome",
                   "ctf",
@@ -2457,7 +2457,7 @@
                 "open_issues": 0,
                 "owner": "stuxnet999",
                 "repo": "MemLabs",
-                "stars": 1943,
+                "stars": 1944,
                 "topics": [
                   "ctf",
                   "ctf-challenges",
@@ -2571,11 +2571,11 @@
             "id": 75189212,
             "language": null,
             "license": "NOASSERTION",
-            "last_commit": "2026-11-22T17:42:14Z",
-            "open_issues": 20,
+            "last_commit": "2026-11-28T15:50:29Z",
+            "open_issues": 12,
             "owner": "jivoi",
             "repo": "awesome-osint",
-            "stars": 31409,
+            "stars": 31429,
             "topics": [
               "awesome-list",
               "osint",
@@ -2597,10 +2597,10 @@
             "language": null,
             "license": null,
             "last_commit": "2026-07-25T12:15:45Z",
-            "open_issues": 188,
+            "open_issues": 193,
             "owner": "enaqx",
             "repo": "awesome-pentest",
-            "stars": 27867,
+            "stars": 27876,
             "topics": [
               "awesome",
               "awesome-list"
@@ -2624,7 +2624,7 @@
             "open_issues": 72,
             "owner": "carpedm20",
             "repo": "awesome-hacking",
-            "stars": 17594,
+            "stars": 17598,
             "topics": [
               "awesome",
               "hacking"
@@ -2645,10 +2645,10 @@
             "language": null,
             "license": "MIT",
             "last_commit": "2026-01-11T02:00:26Z",
-            "open_issues": 428,
+            "open_issues": 432,
             "owner": "sbilly",
             "repo": "awesome-security",
-            "stars": 15183,
+            "stars": 15184,
             "topics": [
               "awesome-list",
               "security"
@@ -2713,7 +2713,7 @@
             "open_issues": 75,
             "owner": "apsdehal",
             "repo": "awesome-ctf",
-            "stars": 12030,
+            "stars": 12033,
             "topics": [
               "awesome",
               "ctf",
@@ -2739,7 +2739,7 @@
             "open_issues": 40,
             "owner": "paralax",
             "repo": "awesome-honeypots",
-            "stars": 10697,
+            "stars": 10698,
             "topics": [
               "awesome",
               "awesome-list",
@@ -2763,10 +2763,10 @@
             "language": "Makefile",
             "license": "Apache-2.0",
             "last_commit": "2026-11-24T23:02:31Z",
-            "open_issues": 1,
+            "open_issues": 3,
             "owner": "ashishb",
             "repo": "android-security-awesome",
-            "stars": 9865,
+            "stars": 9866,
             "topics": [
               "android",
               "awesome",
@@ -2790,10 +2790,10 @@
             "language": null,
             "license": "Apache-2.0",
             "last_commit": "2026-11-26T11:28:53Z",
-            "open_issues": 121,
+            "open_issues": 122,
             "owner": "meirwah",
             "repo": "awesome-incident-response",
-            "stars": 9614,
+            "stars": 9616,
             "topics": [
               "awesome",
               "awesome-list",
@@ -2820,10 +2820,10 @@
             "language": "PHP",
             "license": "MIT",
             "last_commit": "2026-11-25T07:52:42Z",
-            "open_issues": 49,
+            "open_issues": 50,
             "owner": "paragonie",
             "repo": "awesome-appsec",
-            "stars": 7159,
+            "stars": 7160,
             "topics": [
               "application-security",
               "curated",
@@ -2881,7 +2881,7 @@
             "open_issues": 15,
             "owner": "cugu",
             "repo": "awesome-forensics",
-            "stars": 5266,
+            "stars": 5267,
             "topics": [
               "computer-forensics",
               "dfir",
@@ -2909,7 +2909,7 @@
             "open_issues": 14,
             "owner": "giuliacassara",
             "repo": "awesome-social-engineering",
-            "stars": 4352,
+            "stars": 4354,
             "topics": [
               "awesome-list",
               "infosec",
@@ -2936,7 +2936,7 @@
             "open_issues": 6,
             "owner": "pedramamini",
             "repo": "awesome-yara",
-            "stars": 4329,
+            "stars": 4330,
             "topics": [
               "awesome",
               "awesome-list",
@@ -2961,7 +2961,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T04:43:19.755Z",
+    "last_updated": "2026-11-29T03:43:58.563Z",
     "original_repository_info": {
       "archived": false,
       "description": "A list of free and open forensics analysis tools and other resources",
@@ -2973,7 +2973,7 @@
       "open_issues": 5,
       "owner": "mesquidar",
       "repo": "ForensicsTools",
-      "stars": 2642,
+      "stars": 2643,
       "topics": [
         "awesome-list",
         "computer-fore",
